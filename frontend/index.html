@@ -1,14 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="index.css"
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <h1> hello from html</h1>
+    <div class="card">
+        <img src="john.png" alt="user name" id="user-img">
+        <h3 id="user-name">John Doe</h3>
+        <p id="user-gender">Male</p>
+        <button onclick="toggleUser()">toggle user</button>
+        <br>
+        <button onclick="randomUser()">random user</button>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
